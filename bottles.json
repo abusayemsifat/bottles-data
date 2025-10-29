@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure 1L Bottle",
+    "brand": "AquaPure",
+    "price": 8.99,
+    "capacity": "1000ml",
+    "material": "Plastic (BPA-free)",
+    "color": "Blue",
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1600172454284-d3b9db2a1a47"
+  },
+  {
+    "id": 2,
+    "name": "HydroMate Stainless Flask",
+    "brand": "HydroMate",
+    "price": 14.49,
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Bamboo Bottle",
+    "brand": "EcoSip",
+    "price": 19.99,
+    "capacity": "600ml",
+    "material": "Bamboo & Glass",
+    "color": "Natural Wood",
+    "inStock": false,
+    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7"
+  },
+  {
+    "id": 4,
+    "name": "CoolFlow Sports Bottle",
+    "brand": "CoolFlow",
+    "price": 11.25,
+    "capacity": "900ml",
+    "material": "Plastic (BPA-free)",
+    "color": "Red",
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1601046335397-6e1b3b55f8d5"
+  },
+  {
+    "id": 5,
+    "name": "ThermaHydrate Insulated",
+    "brand": "ThermaHydrate",
+    "price": 24.99,
+    "capacity": "1200ml",
+    "material": "Stainless Steel",
+    "color": "Black",
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1588776814546-ec7d8b5dff1b"
+  },
+  {
+    "id": 6,
+    "name": "GlassSip Classic",
+    "brand": "GlassSip",
+    "price": 9.5,
+    "capacity": "700ml",
+    "material": "Glass",
+    "color": "Transparent",
+    "inStock": false,
+    "image": "https://images.unsplash.com/photo-1571687949920-6a27de7a0f86"
+  },
+  {
+    "id": 7,
+    "name": "PureHydro Travel Bottle",
+    "brand": "PureHydro",
+    "price": 12.75,
+    "capacity": "800ml",
+    "material": "Plastic (BPA-free)",
+    "color": "Green",
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1606811841685-3a98144a8f33"
+  },
+  {
+    "id": 8,
+    "name": "ChillMate Thermo Flask",
+    "brand": "ChillMate",
+    "price": 17.99,
+    "capacity": "1000ml",
+    "material": "Stainless Steel",
+    "color": "White",
+    "inStock": false,
+    "image": "https://images.unsplash.com/photo-1585325701954-6c48ac73a2e1"
+  }
+]
